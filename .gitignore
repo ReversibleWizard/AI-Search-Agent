@@ -11,3 +11,4 @@ wheels/
 
 # enviroment variables
 .env
+.idea
